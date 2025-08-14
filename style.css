@@ -1,0 +1,49 @@
+body {
+      background-color: #f7e9df;
+      font-family: 'Inter', sans-serif;
+}
+.btn-primary {
+  background-color: #e88a7a;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #d26d5f;
+}
+    
+input[type="text"],
+input[type="email"],
+textarea {
+    border-radius: 9999px;
+    border: 2px solid black;
+    padding: 0.5rem 1rem;
+    outline-offset: 2px;
+    outline-color: transparent;
+    resize: vertical;
+    transition: outline-color 0.3s ease, box-shadow 0.3s ease;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background-color: #fffaf7;
+    color: #000;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline-color: #e88a7a;
+    box-shadow: 0 0 8px #f4b0a0;
+    border-color: #e88a7a;
+}
+    
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+}
+    
+.acuity-embed .acuity-timeslot {
+    border: 1px solid #000 !important;
+    border-radius: 0.25rem !important;
+}
+.acuity-embed .acuity-timeslot:hover {
+    background-color: #e88a7a !important;
+    color: #fff !important;
+}

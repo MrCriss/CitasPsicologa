@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Psicologia - Agendar citas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+  
+  <header class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto w-full">
+    <a href="#" class="text-red-400 font-semibold hover:underline">Agendar citas</a>
+    <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold text-gray-900">
+      <a href="#servicios" class="hover:text-red-400">Servicios</a>
+      <a href="#mas-sobre" class="hover:text-red-400">Acerca de</a>
+      <a href="#contacto" class="hover:text-red-400">Contacto</a>
+      <a href="#pide-cita" class="btn-primary text-xs px-4 py-2 rounded-full text-white ml-4 hover:bg-red-600">Reservar</a>
+    </nav>
+  </header>
+
+  
+  <section aria-label="Catalina Rios - Psicologa Clinica juvenil y adulto" class="relative w-full max-w-7xl mx-auto bg-gray-900 text-white overflow-hidden rounded-b-lg">
+    <img 
+      src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/267c3d87-a435-41d8-b393-f4b62e4b638b.png"
+      alt="Mesa y silla de consultoría moderna en oficina con luz tenue y sombras de persiana, estilo minimalista en tonos oscuros"
+      class="w-full h-64 object-cover object-center brightness-50"
+      onerror="this.style.display='none'"
+    />
+    <div class="absolute inset-0 flex items-center justify-center px-6">
+      <h1 class="text-center text-lg sm:text-2xl md:text-3xl font-semibold max-w-4xl">Catalina Rios - Psicologa Clinica juvenil y adulto</h1>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="max-w-7xl mx-auto py-12 px-6 sm:px-12">
+    <h2 class="text-lg font-semibold mb-6">Nuestros servicios</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <article>
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/206e12eb-4daf-4aea-a4e6-e9e0653ff0f8.png"
+          alt="Esfera de cerámica blanca con diseño geométrico en fondo neutro, luz suave"
+          class="w-full h-48 object-cover rounded-md shadow"
+          onerror="this.style.display='none'"
+        />
+        <div class="mt-2 text-xs font-semibold">Servicio básico</div>
+        <div class="text-xs font-normal">$100</div>
+        <p class="text-xs mt-1 text-gray-700">
+          "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        </p>
+      </article>
+
+      <article>
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f9408661-3194-4991-b3e9-92f7f61db508.png"
+          alt="Materiales de oficina de diseño minimalista con texturas suaves y tonos beige, sobre superficie clara"
+          class="w-full h-48 object-cover rounded-md shadow"
+          onerror="this.style.display='none'"
+        />
+        <div class="mt-2 text-xs font-semibold">Servicio intermedio</div>
+        <div class="text-xs font-normal">$100</div>
+        <p class="text-xs mt-1 text-gray-700">
+          "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        </p>
+      </article>
+
+      <article>
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9eeedae6-227c-4eb7-8a10-b3a399404ae8.png"
+          alt="Esfera decorativa con textura de líneas paralelas y superficie lisa, en fondo claro con luz natural"
+          class="w-full h-48 object-cover rounded-md shadow"
+          onerror="this.style.display='none'"
+        />
+        <div class="mt-2 text-xs font-semibold">Servicio avanzado</div>
+        <div class="text-xs font-normal">$100</div>
+        <p class="text-xs mt-1 text-gray-700">
+          "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Pide una cita -->
+  <section id="pide-cita" class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-6 sm:px-12 py-12">
+    <div>
+      <h2 class="text-xl font-semibold mb-4">Pide una cita</h2>
+      <p class="mb-8 max-w-lg text-sm font-normal text-gray-900">
+        ¡Hola! Estamos aquí para ayudarte a transformar tu mente. Reserva tu cita hoy mismo y descubre cómo impulsar tu mente.
+      </p>
+      <img 
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/09e1c3d4-1701-4f31-91c4-7c202bef3075.png"
+        alt="Esfera de cristal transparente sobre un suelo oscuro con iluminación tenue y sombras suaves"
+        class="rounded-md shadow-md max-w-full h-auto" 
+        onerror="this.style.display='none'"
+      />
+    </div>
+    <!-- Consulta gratuita -->
+    <div class="flex justify-between items-center">
+      <div>
+        <div class="font-semibold">Consulta gratuita</div>
+        <div>20 minutos</div>
+      </div>
+      <a href="https://calendar.google.com/calendar/u/0/appointments/AcZssZ06PtsLQjCe95oQRSBl5EV81PWTM7SLLrCaNCQ="
+        target="_blank"
+        class="btn-primary px-4 py-1 rounded text-white text-xs">
+        Reservar
+      </a>
+      <div>
+        <div class="font-semibold">Consulta 2</div>
+        <div>20 minutos</div>
+      </div>
+      <a href="https://calendar.google.com/calendar/u/0/appointments/AcZssZ06PtsLQjCe95oQRSBl5EV81PWTM7SLLrCaNCQ="
+        target="_blank"
+        class="btn-primary px-4 py-1 rounded text-white text-xs">
+        Reservar
+      </a>
+    </div>
+    
+
+  </section>
+
+  <!-- Más sobre nuestra Clinica -->
+  <section id="mas-sobre" class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-6 sm:px-12 py-12 items-center">
+    <div>
+      <img 
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/06e35da1-c808-438c-9811-1270ff2ecfca.png"
+        alt="Bolígrafo plateado sobre superficie clara con sombras suaves en estudio minimalista"
+        class="rounded-md shadow-md max-w-full h-auto" 
+        onerror="this.style.display='none'"
+      />
+    </div>
+    <div>
+      <h2 class="font-semibold text-lg mb-4">Más sobre mi profesión</h2>
+      <p class="text-sm mb-8 text-gray-900 max-w-lg">
+
+      </p>
+      <button class="btn-primary text-white px-5 py-2 rounded-full text-xs hover:bg-red-600">Leer más</button>
+    </div>
+  </section>
+
+  <!-- Redes sociales -->
+  <section class="max-w-7xl mx-auto py-8 px-6 sm:px-12">
+    <p class="text-center text-xs mb-6">Síguenos en las redes sociales</p>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/55ff4ee0-e7ce-44b5-b620-b35ea3e43d3c.png"
+        alt="Bolígrafo plateado sobre superficie clara con sombra suave y luz natural"
+        class="rounded-md object-cover h-28 w-44 shadow-md"
+        onerror="this.style.display='none'"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0c2f1549-5b5a-4f3e-bc67-b1dc523c2b36.png"
+        alt="Esfera de cristal transparente en un suelo con sombra oscura y luz tenue"
+        class="rounded-md object-cover h-28 w-44 shadow-md"
+        onerror="this.style.display='none'"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/698c4d4b-36da-4c3f-b0af-8b8a37914437.png"
+        alt="Lámpara de escritorio moderna de metal con foco sobre superficie clara"
+        class="rounded-md object-cover h-28 w-44 shadow-md"
+        onerror="this.style.display='none'"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0b56fca3-e0b6-49cb-b3a6-f94072fd0025.png"
+        alt="Ventana con sombras y una hoja de papel o libro abierto sobre superficie con luz natural"
+        class="rounded-md object-cover h-28 w-44 shadow-md"
+        onerror="this.style.display='none'"
+      />
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="max-w-7xl mx-auto px-6 sm:px-12 py-12 grid grid-cols-1 md:grid-cols-2 gap-12">
+    <div>
+      <h2 class="text-xl font-semibold mb-4">Contáctanos</h2>
+      <p class="mb-8 max-w-md text-sm font-normal text-gray-900">
+        ¿Quieres que trabajemos juntos o necesitas consultar algo? Ingresa tus datos y nos pondremos en contacto contigo en breve. Esperamos tener noticias tuyas pronto.
+      </p>
+    </div>
+    <form class="space-y-4 max-w-md" onsubmit="submitContactForm(event)">
+      <div class="flex gap-4">
+        <input type="text" name="nombre" placeholder="Nombre (obligatorio)" required aria-label="Nombre" class="flex-1" />
+        <input type="text" name="apellido" placeholder="Apellido" aria-label="Apellido" class="flex-1" />
+      </div>
+      <div>
+        <input type="email" name="email" placeholder="Correo electrónico (obligatorio)" required aria-label="Correo electrónico" class="w-full" />
+      </div>
+      <div>
+        <textarea name="mensaje" placeholder="Mensaje (obligatorio)" required aria-label="Mensaje" rows="2" class="w-full"></textarea>
+      </div>
+      <button type="submit" class="btn-primary px-5 py-2 rounded-full text-white text-xs hover:bg-red-600">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-transparent max-w-7xl mx-auto w-full px-6 sm:px-12 py-10 grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-gray-900">
+    <div>
+      <strong>Título del sitio</strong>
+      <p class="mt-4 text-gray-700 text-[11px]">Hecho por Critobal Venegas Vasquez</p>
+    </div>
+    <div>
+      <strong>Ubicación</strong>
+      <p class="mt-4 font-light leading-tight">
+        Calle de ejemplo, 123<br/>
+        Concepción, CP 12345
+      </p>
+    </div>
+    <div>
+      <strong>Contacto</strong>
+      <p class="mt-4 font-light leading-tight">
+        correo@ejemplo.com<br/>
+        (555) 555-5555
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function submitContactForm(e) {
+      e.preventDefault();
+      alert('Gracias por contactarnos. Pronto te responderemos.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
+
